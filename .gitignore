@@ -60,6 +60,9 @@ data/*.csv
 data/*.jsonl
 data/*.gz
 data/*.jsonl.gz
+data/nsta_pprs/*.csv
+data/nsta_pprs/*.parquet
+!data/nsta_pprs/provenance.json
 !data/.gitkeep
 !data/README.md
 !data/*.py
